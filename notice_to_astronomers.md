@@ -1,23 +1,25 @@
 To: atzanida@uw.edu, kenworthy@strw.leidenuniv.nl
-Subject: Possible analogue of Gaia20ehk and ASASSN-21qj: infrared rise in 2015, dips from 2017
+Subject: Possible analogue of ASASSN-21qj: Sun-like star, infrared rise in 2017, five-year fade from 2019
 
 Dear Dr Tzanidakis, dear Dr Kenworthy,
 
 I found a star in public data that may be similar to the ones you studied, and I would value your opinion.
 
-Star: Gaia DR4 2058848102993617920 = WISE J200909.63+353707.2 (20:09:09.62 +35:37:07.8, G = 16.8, about 2 kpc)
+Star: Gaia DR4 2008859837615438592 = WISE J230959.34+561034.1 (23:09:59.33 +56:10:33.6, G = 16.0, about 1.6 kpc). Gaia DR4 gives 5,990 K, log g 4.36 and 1.14 solar radii.
 
 What the data show:
-- WISE saw no hot dust in 2010 or in May 2014 (W1 - W2 near 0).
-- NEOWISE brightens from late 2015, reaching +0.8 mag in W1 and +1.2 mag in W2 by November 2017. The colour temperature of the added light is about 1,100 to 1,400 K. It stayed high until 2021 and has faded slowly since.
-- Gaia DR4 is steady until late 2017, when it shows a 0.6 mag dip with nearly equal depth in BP, G and RP.
-- ZTF shows many irregular dips in 2019, up to 0.8 mag, and more in 2021.
+- 2014 to 2016: steady in NEOWISE, and in Gaia G to 0.01 mag.
+- December 2017: NEOWISE is up by 17% in W1 (7 sigma) and 40% in W2 (11 sigma). The colour temperature of the added light is about 960 K (850 to 1,110 K). W2 is still 21% high in late 2018.
+- April 2019: first dips in Gaia. From late 2019 to 2023, ZTF shows irregular fades of up to 1.8 mag in r and 2.1 mag in g, with A_g/A_r about 1.24.
+- 2024: back to the original level in both the visible and the infrared.
 
-The star is a possible member of the young cluster Biurakan 2 (about 9 Myr, probability 0.5), so a young star with a disk is a real alternative. I have no spectrum. I found no earlier report of its variability.
+The visible fade was already listed in the Frostbyrne catalogue of Gaia DR4 fading stars. I found no earlier report of the infrared rise before it. The star has no spectrum that I know of, so a young star or an unusual binary is not excluded.
+
+A second star, Gaia DR4 2058848102993617920 (WISE J200909.63+353707.2), has a larger infrared rise from late 2015 and dips from late 2017. It looks inflated (2.4 solar radii at 5,030 K) and may belong to a 9 Myr cluster, so a disk around a young star is the simpler explanation there.
 
 Light curves, tables and code: https://github.com/liss-zy00/planet-collision-candidate
 
-Do you think it deserves a spectrum or further monitoring? You are welcome to use any of this.
+Do you think the first star deserves a spectrum? You are welcome to use any of this.
 
 I am an independent researcher and used an AI assistant (Claude) in the analysis.
 

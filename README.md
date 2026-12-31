@@ -1,66 +1,77 @@
-# Planet collision candidate
+# Planet collision candidates
 
-**The star Gaia DR4 2058848102993617920 gained hot dust in 2015 and began to dim irregularly about two years later. Two other stars show this sequence, ASASSN-21qj and Gaia20ehk, and both were explained by colliding planets. This one is a candidate, not a confirmed case: a disk around a young star could also do it.**
+**A quiet Sun-like star, Gaia DR4 2008859837615438592, brightened in the infrared in 2017. About two years later it began a five-year irregular fade, and by 2024 it was back to normal. Two published stars show this sequence, ASASSN-21qj and Gaia20ehk, and both were explained by colliding planets. This one is a candidate: there is no spectrum of it yet. A second star, Gaia DR4 2058848102993617920, shows a similar sequence but is probably young, so a disk explains it more easily.**
 
-![Infrared and visible light curves](figures/light_curves.png)
+![Infrared and visible light curves of J2309+5610](figures/J2309_light_curves.png)
 
-## The star
+## Main candidate: J2309+5610
 
 | | |
 |---|---|
-| Names | Gaia DR4 2058848102993617920, WISE J200909.63+353707.2, 2MASS J20090961+3537078 |
-| Position (J2000) | 20:09:09.62 +35:37:07.8, in Cygnus |
-| Brightness | G = 16.76, BP − RP = 2.06, K = 13.2 |
-| Parallax | 0.490 ± 0.034 mas, about 2 kpc |
-| Possible cluster | Biurakan 2, about 9 million years old. Membership probability 0.5 ([Cantat-Gaudin et al.](https://doi.org/10.1051/0004-6361/202038192)) |
+| Names | Gaia DR4 2008859837615438592, WISE J230959.34+561034.1, ZTF18accatex |
+| Position (J2000) | 23:09:59.33 +56:10:33.6, in Cassiopeia |
+| Brightness | G = 16.03, BP − RP = 1.17, K = 14.0 |
+| Distance | parallax 0.591 ± 0.023 mas, about 1.6 kpc |
+| Star, from Gaia DR4 (GSP-Phot) | 5,990 K, log g 4.36, 1.14 solar radii: close to the Sun |
 
-## What the data show
-
-| When | Infrared (WISE, NEOWISE) | Visible (Gaia, ZTF) |
+| When | Infrared (NEOWISE) | Visible (Gaia, ZTF) |
 |---|---|---|
-| 2010 to May 2014 | W1 − W2 near 0, no hot dust seen | no data used |
-| Nov 2014 to May 2015 | W2 brighter by about 0.25 mag, W1 almost unchanged | steady |
-| Nov 2015 | clear rise in both bands | steady |
-| Nov 2017 | up by 0.8 mag in W1 and 1.2 mag in W2 | first deep dip, 0.6 mag |
-| 2018 | still high, with one lower visit in May | small dips |
-| Apr 2019 to early 2020 | high | many dips, up to 0.8 mag |
-| 2021 | highest point, in May | dips in spring and autumn |
-| 2022 to 2025 | fades slowly, until the last data in 2024 | almost steady |
+| 2014 to 2016 | steady, no hot dust seen | steady to 0.01 mag |
+| Dec 2017 | +17% at 3.4 µm (7σ), +40% at 4.6 µm (11σ) | about 0.05 mag brighter, same colour, until mid 2018 |
+| Late 2018 | still +21% at 4.6 µm (5σ) | back to the earlier level |
+| Apr 2019 | back to normal | first dips |
+| Late 2019 to 2023 | below normal, as the star itself is covered | irregular fades, up to 1.8 mag in r and 2.1 mag in g |
+| 2024 on | back to normal | back to normal |
 
-- **Dust temperature:** about 1,100 K at first, then 1,200 to 1,400 K. It comes from the two infrared bands, treating the added light as a blackbody.
-- **Dust area:** at least 0.01 au², for a distance of 2 kpc and no correction for interstellar dust.
-- **Colour of the dips:** nearly the same depth in BP, G and RP in the first dip, so the dust that crosses the star is not dominated by small grains.
+- **Dust temperature:** about 960 K (850 to 1,110 K) in December 2017, from the two infrared bands. The published cases have 900 to 1,000 K.
+- **Dust area:** about 0.0006 au², for 1.6 kpc and that temperature. It is small, a disc of about 3 solar radii.
+- **Colour of the fade:** the star gets redder as it fades. The g dimming is 1.24 times the r dimming, so dust covers the star. Ordinary interstellar dust gives about 1.4, so the grains are probably a little larger.
+
+**What is new here.** The visible fade was already in the [fading stars catalogue](https://github.com/Frostbyrne/gaia-dr4-fading-stars). We found no earlier report of the infrared rise that came before it.
+
+## Second star: J2009+3537
+
+![Infrared and visible light curves of J2009+3537](figures/J2009_light_curves.png)
+
+| | |
+|---|---|
+| Names | Gaia DR4 2058848102993617920, WISE J200909.63+353707.2 |
+| Position (J2000) | 20:09:09.62 +35:37:07.8, in Cygnus |
+| Distance | parallax 0.490 ± 0.034 mas, about 2 kpc |
+| Star, from Gaia DR4 (GSP-Phot) | 5,030 K, log g 3.70, 2.4 solar radii: too large for a normal star of this temperature |
+| Possible cluster | Biurakan 2, about 9 million years old, membership probability 0.5 ([Cantat-Gaudin et al.](https://doi.org/10.1051/0004-6361/202038192)) |
+
+The infrared rises from late 2015, by 0.8 mag at 3.4 µm and 1.2 mag at 4.6 µm by November 2017, stays high until 2021 and then fades slowly. The dust is at 1,100 to 1,400 K. Irregular visible dips of up to 0.8 mag start in November 2017.
+
+**It is probably a young star.** It is too large for its temperature, Gaia's variability classifier gives 0.60 for a young object, Hα emission is hinted at 2.6σ, and it may belong to a young cluster. New material falling into a young disk could produce all of this. Against a long-lived disk, WISE saw no hot dust in 2010.
+
+It is on the automatic candidate list of the fading stars catalogue. We found no discussion of it.
 
 ## What we checked
 
-- **Is it the right star?** The nearest bright neighbour is 4.1″ away. The infrared position stays within 0.5″ of our star before and after the rise, so the neighbour is not the source.
+- **Is it the right star?** The neighbours of J2309 are 3.2″ and 3.9″ away and fainter. If one of them had caused the rise, the infrared position would have moved by about 0.5″ to 1″. It moved by less than 0.2″. For J2009 the nearest bright neighbour is 4.1″ away and the position stays within 0.5″.
 - **Are the infrared data clean?** Only exposures without artefact flags in W1 and W2 are used.
-- **Is it common?** We looked at the infrared history of 242 stars that dim or brighten, from our own search of Gaia DR4 and from the [fading stars catalogue](https://github.com/Frostbyrne/gaia-dr4-fading-stars). It is the only one where hot dust appears first, stays for years, and the dips follow. Two others are related:
-
-| Star | Infrared | Visible |
-|---|---|---|
-| Gaia DR4 2031724044526120704 (Gaia19alg) | jumps by 1.1 mag in W2 by April 2019 and stays high | had already dimmed by December 2018 |
-| Gaia DR4 2008859837615438592 (ZTF18accatex) | a short, small rise in December 2017, 0.35 mag in W2 | dims by up to 2.5 mag from late 2019 |
-
-  Both were already listed as fading stars. The second one also has the infrared first, but the rise is weak and short.
-
-- **Is it known?** We found no report of its variability in SIMBAD, VSX, Gaia alerts or a web search.
+- **Is it common?** We looked at the infrared history of 242 stars that dim or brighten. In three of them new hot dust appears close to a dimming: these two and Gaia19alg (2031724044526120704), a T Tauri star according to Gaia, which dimmed before its infrared rise.
+- **Could J2309 be an accreting white dwarf?** The fading stars catalogue carries the label "nova-like", marked as doubtful. Those stars flicker by a few percent or more all the time. This star was steady to 1% for three years, and its colours are those of a normal star.
+- **Others alike.** Another star, [Gaia DR4 458580156490421248](https://github.com/macrogrants/skydex/pull/5152), was reported in December 2026 with an infrared rise as its dips began.
 
 ## What could prove it wrong
 
-- **A young star with a disk.** The possible cluster is very young. New infall of gas and dust close to the star could give both the infrared rise and the dips. A spectrum showing strong hydrogen emission would point this way.
-- **Hot dust very close in.** At 1,200 to 1,400 K the dust is hotter than in the other two cases (900 to 1,000 K).
+- **A young star.** Hα emission or lithium in the spectrum of J2309 would point to a young star with a disk.
+- **An unusual binary.** Broad emission lines would point to an accreting companion.
+- **A change in the star itself.** The 0.05 mag rise in visible light during the infrared rise is real. It is much smaller than the infrared rise. Light reflected by the dust could explain it, but we did not model it.
 
-**What is needed:** an optical spectrum (star type, age, Hα), near-infrared photometry and new visible monitoring.
+**What is needed:** a spectrum of J2309 (type, age, Hα, lithium). At magnitude 16 this needs a medium-size telescope. The star is at normal brightness now.
 
 ## Find what you need
 
 | You want | Go to |
 |---|---|
-| Infrared, one row per visit, with dust temperature | [`results/neowise_visits.csv`](results/neowise_visits.csv) |
-| Infrared, every exposure | [`results/neowise_single_exposures.tbl`](results/neowise_single_exposures.tbl) |
-| Gaia DR4 light curve, change in magnitude | [`results/gaia_epochs.csv`](results/gaia_epochs.csv) |
-| ZTF light curve | [`results/ztf.csv`](results/ztf.csv) |
+| J2309: infrared per visit, with dust temperature | [`results/J2309/neowise_visits.csv`](results/J2309/neowise_visits.csv) |
+| J2309: visible light curves | [`gaia_epochs.csv`](results/J2309/gaia_epochs.csv), [`ztf.csv`](results/J2309/ztf.csv) |
+| J2009: the same | [`results/J2009/`](results/J2009) |
+| Every infrared exposure | `neowise_single_exposures.tbl` in each folder |
+| The three stars with new dust, side by side | [`results/related_stars.csv`](results/related_stars.csv) |
 | The message to specialists | [`notice_to_astronomers.md`](notice_to_astronomers.md) |
 
 ## Reproduce
@@ -69,13 +80,13 @@
 python code/figure.py
 ```
 
-Python 3, numpy, pandas, matplotlib. It rebuilds the infrared table and the figure from the files in `results/`.
+Python 3, numpy, pandas, matplotlib. It rebuilds the infrared tables and the figures from the files in `results/`.
 
 ## Limits
 
 - Independent work, not peer reviewed.
-- Stellar type, reddening and age were not measured here. The cluster membership is uncertain.
-- The blackbody temperature uses only two bands.
+- No spectra. Star types and sizes come from Gaia's automatic analysis, which can fail for unusual stars.
+- The temperature uses only two infrared bands.
 
 ## Cite and reuse
 
