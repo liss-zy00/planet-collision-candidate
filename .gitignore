@@ -1,0 +1,13 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!results/
+!results/*.csv
+!results/neowise_single_exposures.tbl
+!figures/
+!figures/*.png
+!notice_to_astronomers.md
