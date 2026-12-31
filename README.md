@@ -1,10 +1,12 @@
 # Planet collision candidates
 
-**A quiet Sun-like star, Gaia DR4 2008859837615438592, brightened in the infrared in 2017. About two years later it began a five-year irregular fade, and by 2024 it was back to normal. Two published stars show this sequence, ASASSN-21qj and Gaia20ehk, and both were explained by colliding planets. This one is a candidate: there is no spectrum of it yet. A second star, Gaia DR4 2058848102993617920, shows a similar sequence but is probably young, so a disk explains it more easily.**
+**An independent study of a quiet Sun-like star, Gaia DR4 2008859837615438592, that brightened in the infrared in 2017 and then faded irregularly for five years. [Ludvig Flink published this star first](https://doi.org/10.5281/zenodo.25410197), on 19 December 2026, with a more complete analysis. We found it separately on 30 December and did not know his note. What we add: Pan-STARRS shows the star was steady from 2010 to 2014, and against that level it was 5% to 8% brighter twice, in 2018 and in late 2024. The hot dust was gone by July 2026.**
+
+> **Correction, 31 December 2026.** An earlier version of this page said that we found no earlier report of the infrared rise. That was wrong. Please cite [Flink (2026)](https://doi.org/10.5281/zenodo.25562509) for the discovery.
 
 ![Infrared and visible light curves of J2309+5610](figures/J2309_light_curves.png)
 
-## Main candidate: J2309+5610
+## J2309+5610
 
 | | |
 |---|---|
@@ -27,7 +29,25 @@
 - **Dust area:** about 0.0006 au², for 1.6 kpc and that temperature. It is small, a disc of about 3 solar radii.
 - **Colour of the fade:** the star gets redder as it fades. The g dimming is 1.24 times the r dimming, so dust covers the star. Ordinary interstellar dust gives about 1.4, so the grains are probably a little larger.
 
-**What is new here.** The visible fade was already in the [fading stars catalogue](https://github.com/Frostbyrne/gaia-dr4-fading-stars). We found no earlier report of the infrared rise that came before it.
+### Credit
+
+- **Flink (2026)** found the infrared rise, the fade, the 5% visible brightening in 2018 and 2024, and the absence of hot dust in SPHEREx in 2025 and 2026. His note also uses TESS, which shows that the dust moved at 35 km/s or more. [Latest version](https://doi.org/10.5281/zenodo.25562509).
+- The visible fade is also in the [fading stars catalogue](https://github.com/Frostbyrne/gaia-dr4-fading-stars).
+
+### What we add
+
+**1. The level before the event, from Pan-STARRS (2010 to 2014).** In 37 band and night pairs, corrected with 14 neighbours, the star stays within about 1%, with a few points at 2% to 4%. Flink's note says that these data could not be reached. They give a normal level that does not depend on Gaia or on the choice of a quiet period in ZTF:
+
+| Period | Change in g (mag) | Change in r (mag) |
+|---|---|---|
+| May to Jul 2018, with hot dust | −0.059 | −0.060 |
+| Oct to Dec 2018 | +0.026 | +0.018 |
+| Sep to Dec 2024, after the fade | −0.078 | −0.052 |
+| Sep to Oct 2025 | −0.020 | −0.002 |
+
+Negative means brighter. The statistical error is 0.004 mag. Neighbouring stars scatter by 0.008 to 0.013 mag, which is the realistic error. So both bright phases are real, and the second one is slightly bluer. We do not know the cause.
+
+**2. No hot dust in July 2026, measured separately.** In 157 SPHEREx images, compared with 14 stars in the same field, the extra light at 4.6 µm is −4 ± 5%. For dust at 960 K it is below 9% (95% confidence). It was +40% in December 2017.
 
 ## Second star: J2009+3537
 
@@ -59,7 +79,7 @@ It is on the automatic candidate list of the fading stars catalogue. We found no
 
 - **A young star.** Hα emission or lithium in the spectrum of J2309 would point to a young star with a disk.
 - **An unusual binary.** Broad emission lines would point to an accreting companion.
-- **A change in the star itself.** The 0.05 mag rise in visible light during the infrared rise is real. It is much smaller than the infrared rise. Light reflected by the dust could explain it, but we did not model it.
+- **A change in the star itself.** The star brightened by 5% to 8% in visible light in 2018 and again in 2024. Flink suggests light reflected by the dust in 2018. Slow changes in star spots are another possibility that we did not test.
 
 **What is needed:** a spectrum of J2309 (type, age, Hα, lithium). At magnitude 16 this needs a medium-size telescope. The star is at normal brightness now.
 
@@ -69,6 +89,8 @@ It is on the automatic candidate list of the fading stars catalogue. We found no
 |---|---|
 | J2309: infrared per visit, with dust temperature | [`results/J2309/neowise_visits.csv`](results/J2309/neowise_visits.csv) |
 | J2309: visible light curves | [`gaia_epochs.csv`](results/J2309/gaia_epochs.csv), [`ztf.csv`](results/J2309/ztf.csv) |
+| J2309: visible level against 2010 to 2014 | [`level_against_pan_starrs.csv`](results/J2309/level_against_pan_starrs.csv) |
+| J2309: SPHEREx fluxes, July 2026 | [`spherex_2026.csv`](results/J2309/spherex_2026.csv) |
 | J2009: the same | [`results/J2009/`](results/J2009) |
 | Every infrared exposure | `neowise_single_exposures.tbl` in each folder |
 | The three stars with new dust, side by side | [`results/related_stars.csv`](results/related_stars.csv) |
@@ -79,15 +101,15 @@ It is on the automatic candidate list of the fading stars catalogue. We found no
 python code/figure.py
 ```
 
-Python 3, numpy, pandas, matplotlib. It rebuilds the infrared tables and the figures from the files in `results/`.
+Python 3, numpy, pandas, matplotlib. It rebuilds the infrared tables and the figures from the files in `results/`. `code/spherex_photometry.py` measures a star in SPHEREx cutouts (it also needs astropy and scipy).
 
 ## Limits
 
-- Independent work, not peer reviewed.
+- Independent work, not peer reviewed. For J2309 the priority belongs to Flink (2026).
 - No spectra. Star types and sizes come from Gaia's automatic analysis, which can fail for unusual stars.
 - The temperature uses only two infrared bands.
 
 ## Cite and reuse
 
-See [`CITATION.cff`](CITATION.cff). Code under the [MIT licence](LICENSE). Data from ESA Gaia DR4, NASA/JPL WISE and NEOWISE, and the Zwicky Transient Facility (IRSA).
+See [`CITATION.cff`](CITATION.cff). Code under the [MIT licence](LICENSE). Data from ESA Gaia DR4, NASA/JPL WISE and NEOWISE, SPHEREx, Pan-STARRS1 (MAST), and the Zwicky Transient Facility (IRSA).
 Comparison cases: [ASASSN-21qj, Kenworthy et al. 2023](https://arxiv.org/abs/2310.08360) and [Gaia20ehk, Tzanidakis et al. 2026](https://arxiv.org/abs/2603.10952).

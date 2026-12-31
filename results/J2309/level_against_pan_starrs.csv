@@ -1,0 +1,9 @@
+period,band,change_from_2010_2014_mag,error_mag,scatter_of_9_neighbours_mag
+May to Jul 2018,ZTF g,-0.059,0.004,0.013
+May to Jul 2018,ZTF r,-0.06,0.004,0.011
+Oct to Dec 2018,ZTF g,0.026,0.004,0.011
+Oct to Dec 2018,ZTF r,0.018,0.003,0.009
+Sep to Dec 2024,ZTF g,-0.078,0.004,0.013
+Sep to Dec 2024,ZTF r,-0.052,0.003,0.009
+Sep to Oct 2025,ZTF g,-0.02,0.003,0.009
+Sep to Oct 2025,ZTF r,-0.002,0.003,0.008

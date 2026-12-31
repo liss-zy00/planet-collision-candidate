@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Planet collision candidates: Gaia DR4 2008859837615438592 and 2058848102993617920"
-message: "If you use this work, please cite this repository and the original surveys (Gaia, NEOWISE, ZTF)."
+message: "If you use this work, please cite Flink (2026, doi 10.5281/zenodo.25562509), who published J2309+5610 first, this repository and the original surveys."
 type: dataset
 authors:
   - alias: Lizzy
