@@ -35,7 +35,15 @@
 
 - **Is it the right star?** The nearest bright neighbour is 4.1″ away. The infrared position stays within 0.5″ of our star before and after the rise, so the neighbour is not the source.
 - **Are the infrared data clean?** Only exposures without artefact flags in W1 and W2 are used.
-- **Is it common?** We looked at the infrared history of 217 stars that dim or brighten, from our own search of Gaia DR4 and from the [fading stars catalogue](https://github.com/Frostbyrne/gaia-dr4-fading-stars). Only this one starts without hot dust and then gains it for years.
+- **Is it common?** We looked at the infrared history of 242 stars that dim or brighten, from our own search of Gaia DR4 and from the [fading stars catalogue](https://github.com/Frostbyrne/gaia-dr4-fading-stars). It is the only one where hot dust appears first, stays for years, and the dips follow. Two others are related:
+
+| Star | Infrared | Visible |
+|---|---|---|
+| Gaia DR4 2031724044526120704 (Gaia19alg) | jumps by 1.1 mag in W2 by April 2019 and stays high | had already dimmed by December 2018 |
+| Gaia DR4 2008859837615438592 (ZTF18accatex) | a short, small rise in December 2017, 0.35 mag in W2 | dims by up to 2.5 mag from late 2019 |
+
+  Both were already listed as fading stars. The second one also has the infrared first, but the rise is weak and short.
+
 - **Is it known?** We found no report of its variability in SIMBAD, VSX, Gaia alerts or a web search.
 
 ## What could prove it wrong
