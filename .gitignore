@@ -10,7 +10,6 @@
 !results/neowise_single_exposures.tbl
 !figures/
 !figures/*.png
-!notice_to_astronomers.md
 
 !results/*/
 !results/*/*.csv

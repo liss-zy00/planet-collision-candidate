@@ -72,7 +72,6 @@ It is on the automatic candidate list of the fading stars catalogue. We found no
 | J2009: the same | [`results/J2009/`](results/J2009) |
 | Every infrared exposure | `neowise_single_exposures.tbl` in each folder |
 | The three stars with new dust, side by side | [`results/related_stars.csv`](results/related_stars.csv) |
-| The message to specialists | [`notice_to_astronomers.md`](notice_to_astronomers.md) |
 
 ## Reproduce
 
